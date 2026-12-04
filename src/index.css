@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-navy: #0F1E4A;
+  --color-brand-purple: #6A3FB5;
+  --color-brand-teal: #1FA6A0;
+  --color-brand-babyblue: #A9D6F5;
+  --color-brand-offwhite: #F7F9FC;
+  --color-brand-ink: #1B1F2A;
+  --color-brand-muted: #64748B;
+  --color-brand-border: #E2E8F0;
+
+  --font-heading: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-arabic: "Cairo", "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  *:focus-visible {
+    outline: 3px solid #6A3FB5;
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+}
+
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.transform-style-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+.hero-glow {
+  background: radial-gradient(circle at 50% 18%, rgba(106, 63, 181, 0.08) 0%, rgba(31, 166, 160, 0.05) 48%, transparent 78%);
+}
